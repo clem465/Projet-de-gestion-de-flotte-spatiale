@@ -1,0 +1,39 @@
+{
+    "name": "Flotte",
+    "spaceships": [
+        {
+            "name": "Bayta",
+            "shipType": "marchand",
+            "crew": [
+                {
+                    "first_name": "Gaal",
+                    "last_name": "Dornick",
+                    "gender": "femme",
+                    "age": "34",
+                    "role": "technicien"
+                },
+                {
+                    "first_name": "Clément",
+                    "last_name": "Hubert",
+                    "gender": "homme",
+                    "age": "18",
+                    "role": "commandant"
+                },
+                {
+                    "first_name": "Leno",
+                    "last_name": "Barafon",
+                    "gender": "homme",
+                    "age": "18",
+                    "role": "pilote"
+                },
+                {
+                    "first_name": "kiko",
+                    "last_name": "Lamano",
+                    "gender": "homme",
+                    "age": "21",
+                    "role": "technicien"
+                }
+            ]
+        }
+    ]
+}
